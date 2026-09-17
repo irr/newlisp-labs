@@ -5,6 +5,7 @@
     "/usr/lib/i386-linux-gnu/libevent-2.0.so.5" ; Ubuntu 14.04 LTS (32 bit)
     "/usr/local/lib/libevent.so" ; https://github.com/downloads/libevent/libevent/libevent-2.0.21-stable.tar.gz
     "/usr/lib/libevent-2.0.so.5" ; Ubuntu 12.04.3 LTS
+    "/usr/lib/x86_64-linux-gnu/libevent.so" ; Ubuntu 24.04
 ))
 
 (setq lib (files (or (find true (map file? files)) (throw-error "cannot find libevent library"))))
