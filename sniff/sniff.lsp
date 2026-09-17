@@ -62,7 +62,7 @@ default output mode is no output.
 	"/usr/lib/libpcap.so.0.8"  ; UBUNTU 9.04
 	"/usr/lib/libpcap.so.1.0.0"; UBUNTU 9.04
 	"/usr/lib/libpcap.so.6.0"  ; OpenBSD 4.8
-	"c:/windows/system32/wpcap.dll" ; Win32 XP
+	"/usr/lib/x86_64-linux-gnu/libpcap.so.1.10.4"; UBUNTU 24.04
 ))
 
 (set 'libpcap (files (or
